@@ -1,0 +1,115 @@
+{
+  "$schema": "./schemas/log.schema.json",
+  "version": "2.4.0",
+  "project": "binance-tracker",
+  "_meta": {
+    "schemaVersion": "2.4.0",
+    "totalEntries": 1,
+    "firstEntry": "2026-02-01T11:47:23Z",
+    "lastEntry": "2026-02-01T11:47:23Z",
+    "entriesPruned": 0
+  },
+  "entries": [
+    {
+      "id": "log_675964a92ac6",
+      "timestamp": "2026-02-01T11:47:23Z",
+      "sessionId": null,
+      "action": "system_initialized",
+      "actor": "system",
+      "taskId": null,
+      "before": null,
+      "after": null,
+      "details": "CLEO system initialized for project: binance-tracker"
+    },
+    {
+      "id": "log-1769946509-ad73f0",
+      "timestamp": "2026-02-01T11:48:30Z",
+      "action": "task_created",
+      "taskId": "T001",
+      "actor": "system",
+      "details": {
+        "title": "The Oracle Trading Hub",
+        "status": "pending",
+        "priority": "high"
+      },
+      "before": null,
+      "after": {
+        "title": "The Oracle Trading Hub",
+        "status": "pending",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "log-1769946510-c5d55f",
+      "timestamp": "2026-02-01T11:48:30Z",
+      "action": "task_created",
+      "taskId": "T002",
+      "actor": "system",
+      "details": {
+        "title": "Architect: Design Sharded Candle Schema",
+        "status": "pending",
+        "priority": "high"
+      },
+      "before": null,
+      "after": {
+        "title": "Architect: Design Sharded Candle Schema",
+        "status": "pending",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "log-1769946510-716c7e",
+      "timestamp": "2026-02-01T11:48:30Z",
+      "action": "task_created",
+      "taskId": "T003",
+      "actor": "system",
+      "details": {
+        "title": "Developer: Create mock_harvester.py for Sandbox",
+        "status": "pending",
+        "priority": "high"
+      },
+      "before": null,
+      "after": {
+        "title": "Developer: Create mock_harvester.py for Sandbox",
+        "status": "pending",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "log-1769946511-789af2",
+      "timestamp": "2026-02-01T11:48:31Z",
+      "action": "task_created",
+      "taskId": "T004",
+      "actor": "system",
+      "details": {
+        "title": "Sentinel: Secure .env handler",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "before": null,
+      "after": {
+        "title": "Sentinel: Secure .env handler",
+        "status": "pending",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "log-1769946511-b01d50",
+      "timestamp": "2026-02-01T11:48:31Z",
+      "action": "task_created",
+      "taskId": "T005",
+      "actor": "system",
+      "details": {
+        "title": "UI Specialist: Build Streamlit Login Shell",
+        "status": "pending",
+        "priority": "high"
+      },
+      "before": null,
+      "after": {
+        "title": "UI Specialist: Build Streamlit Login Shell",
+        "status": "pending",
+        "priority": "high"
+      }
+    }
+  ]
+}
